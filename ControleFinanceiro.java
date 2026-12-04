@@ -103,6 +103,18 @@ public class ControleFinanceiro {
                             // - Some 'valorGuardar' em 'guardadoMeta'
                             // - Verifique se 'guardadoMeta' >= 'objetivoMeta' para dar os parabéns ao usuário!
 
+
+                        if (valorGuarda <= 0){
+                           System.out.print("erro");
+
+                           }else if (valorGuardar > saldo){
+                                System.out.println ("saldo insuficiente");
+
+                            }else{
+                             valorGuardar + saldo;
+                             guardadoMeta >= objetivoMeta; }
+                          
+
                     }
                     break;
 
