@@ -36,7 +36,16 @@ public class ControleFinanceiro {
                 case 1:
                     System.out.print("Valor da receita: R$ ");
                     double valorReceita = scanner.nextDouble();
-                    scanner.nextLine(); // Limpa o ENTER do teclado
+                    scanner.nextLine();
+
+                if (ValorReceita<=0) {
+                    System.out.println ("Saldo insufuciente");
+
+
+                    }else{
+
+                        ValorReceita = Saldo + TotalReceita
+                         System.out.println ("Saldo enviado com sucesso");
 
                     // Arrume 1: Verifique se 'valorReceita' é menor ou igual a zero.
                         // Se for, mostre uma mensagem de erro.
