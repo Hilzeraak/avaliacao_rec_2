@@ -36,20 +36,18 @@ public class ControleFinanceiro {
                 case 1:
                     System.out.print("Valor da receita: R$ ");
                     double valorReceita = scanner.nextDouble();
-                    scanner.nextLine();
-
-                if (ValorReceita<=0) {
-                    System.out.println ("Saldo insufuciente");
-
-
-                    }else{
-
-                        ValorReceita = Saldo + TotalReceita
-                         System.out.println ("Saldo enviado com sucesso");
+                    scanner.nextLine(); // Limpa o ENTER do teclado
 
                     // Arrume 1: Verifique se 'valorReceita' é menor ou igual a zero.
                         // Se for, mostre uma mensagem de erro.
                         // Senão, some 'valorReceita' nas variáveis 'saldo' e 'totalReceitas' e avise que deu certo.
+                    if(valorReceita <= 0) {
+                        System.out.println("saldo insuficiente"); }
+                    else { 
+                        valorReceita = saldo + totalReceitas;
+                        System.out.println("concluido com sucesso");
+                    }
+
 
                     break;
 
@@ -82,7 +80,14 @@ public class ControleFinanceiro {
                     // Arrume 3: Se 'valorMeta' <= 0, mostre erro.
                         // Senão, guarde 'valorMeta' na variável 'objetivoMeta' e mostre mensagem de sucesso.
 
-                    break;
+                if (valorMeta <= 0) {
+                    System.out.println ("Meta não enviado"); 
+
+                }else{
+                   objetivoMeta = objetivoMeta + valorMeta;
+                   System.out.println ("Meta com sucesso"); }
+
+                break;
 
                 case 4:
                     if (objetivoMeta <= 0) {
